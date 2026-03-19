@@ -1,0 +1,53 @@
+<!DOCTYPE html>
+<html lang="pt-br">
+<head>
+  <meta charset="UTF-8">
+  <title>Dashboard</title>
+
+
+  <link href="https://cdn.jsdelivr.net/npm/bootstrap@5.3.0/dist/css/bootstrap.min.css" rel="stylesheet">
+
+  <link rel="stylesheet" href="css/style.css">
+</head>
+
+<body>
+
+
+<nav class="navbar navbar-dark bg-dark px-3">
+  <span class="navbar-brand">Meu Sistema</span>
+
+  <div class="d-flex align-items-center text-white">
+    <div class="bg-primary text-white rounded p-2 me-2" id="iniciais">
+      WE
+    </div>
+
+    <div class="me-3">
+      <strong id="nomeUsuario">Nome</strong><br>
+      <small id="tipoUsuario">Administrador</small>
+    </div>
+
+    <button class="btn btn-outline-light btn-sm" id="logout">
+      Sair
+    </button>
+  </div>
+</nav>
+
+
+<div class="container mt-4">
+  <div class="card p-4 shadow-sm">
+
+    <h4 class="text-primary">
+      Seja bem-vindo(a), <span id="nome"></span>!
+    </h4>
+
+    <p class="text-muted mt-2">
+      Este é o seu painel de controle. Você está logado no sistema com privilégios de 
+      <strong id="tipoTexto">Administrador</strong>.
+    </p>
+
+  </div>
+</div>
+
+<script src="js/dashboard.js"></script>
+</body>
+</html>
